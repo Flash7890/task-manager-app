@@ -1,0 +1,45 @@
+Task Management System — MERN Stack
+A basic Task Management CRUD application built with:
+
+MongoDB + Mongoose (Database)
+Express.js (Backend framework)
+React (Frontend)
+Node.js (Runtime)
+
+
+Project Structure
+task-manager/
+├── backend/
+│   ├── models/
+│   │   └── Task.js          ← Mongoose schema
+│   ├── controllers/
+│   │   └── taskController.js ← CRUD logic
+│   ├── routes/
+│   │   └── taskRoutes.js     ← API route definitions
+│   ├── server.js             ← Express app + DB connection
+│   ├── .env.example          ← Copy to .env and fill in values
+│   └── package.json
+│
+└── frontend/
+    ├── public/
+    │   └── index.html
+    ├── src/
+    │   ├── api/
+    │   │   └── taskApi.js    ← All axios API calls
+    │   ├── components/
+    │   │   ├── TaskForm.jsx  ← Add task form
+    │   │   ├── TaskCard.jsx  ← Single task card
+    │   │   └── TaskList.jsx  ← Renders list of cards
+    │   ├── App.jsx           ← Main component with state
+    │   ├── App.css           ← All styles
+    │   └── index.js          ← React entry point
+    └── package.json
+
+API Endpoints
+MethodEndpointDescriptionGET/api/tasksGet all tasksPOST/api/tasksCreate a taskPUT/api/tasks/:idUpdate task statusDELETE/api/tasks/:idDelete a task
+
+Setup & Run
+Prerequisites
+
+Node.js installed
+MongoDB running locally OR a MongoDB Atlas URI
